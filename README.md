@@ -1,87 +1,71 @@
-# Đặng Minh Nhật
-
-**Software Engineer | Systems & Full-stack Developer | Blockchain Researcher | Ho Chi Minh City, Vietnam**
-
-> *"Bridging the gap between immutable system integrity and seamless user experiences."*
-
-## Profile
-
-Software Engineer & Computer Science student at HCMUT, specializing in the synergy between System Integrity, High-Performance Native/GPU Applications, and Modern Web/Mobile Systems. With a strong foundation in Distributed Systems, Blockchain (Phygital Security), and Rust/Python engineering, I build reliable, fail-closed backend architectures paired with fast, intuitive cross-platform interfaces.
-
-## Featured Engineering Projects
-
-#### [ZoneTrading](https://github.com/MinzNhat/ZoneTrading) · [Live Web](https://zonetrading.zone-trading.workers.dev)
-An open-source, GPU-accelerated multi-market charting and trading platform built in Rust for Windows, Android, and WebAssembly.
-* **Role:** Creator & Lead Engineer.
-* **Core Tech:** Rust (Makepad GPU UI, WebAssembly), Python (FastAPI, SQLite), MQL5, Cloudflare Workers (D1, Durable Objects).
-* **Key Highlights:** Clean-room Pine Script v4-v6 interpreter, Footprint & Liquidity Heatmap orderflow engine, Voronoi/Treemap Market Map, multi-market News terminal, and Zoni AI assistant with MCP support.
-* **Execution Safety:** Fail-closed SQLite WAL (`synchronous=FULL`) idempotency, per-request MT5 order-tag reconciliation, and cross-process refresh-token family rotation.
-
-#### [SecureQR Microservice](https://github.com/MinzNhat/Protected_QR)
-A stateless, production-grade microservice for generating "Copy-Sensitive" QR codes.
-* **Role:** Service Designer.
-* **Core Tech:** Python (OpenCV/NumPy), Node.js (Gateway), Docker.
-* **Key Challenge:** Maintaining QR Error Correction Level H while embedding a physical security pattern.
-* **Solution:** Engineered a strictly typed 34-byte binary packing protocol to ensure deterministic QR generation. The service is fully containerized and stateless, ready for horizontal scaling.
-
-## Technical Arsenal
-
 <div align="center">
 
-| Domain | Technologies & Tools |
-| :--- | :--- |
-| **Systems & GPU UI** | Rust, Makepad, WebAssembly (WASM), MQL5 |
-| **Mobile Engineering** | React Native, Kotlin, Android |
-| **Frontend Engineering** | React, Next.js, Angular, WebSquare5 |
-| **Backend Engineering** | Python (FastAPI), Node.js (TypeScript), Express, NestJS |
-| **Blockchain Core** | Hyperledger Fabric, Chaincode (Node.js), IPFS |
-| **Database & Storage** | SQLite, MongoDB, OracleDB, Redis, Cloudflare D1 |
-| **DevOps & Cloud** | Cloudflare Workers, Docker, GitHub Actions, Shell Scripting |
+<h1>Đặng Minh Nhật</h1>
 
-</div>
+<p>
+  <strong>Software Engineer</strong> · Systems, GPU UI & Full-Stack · Ho Chi Minh City, Vietnam
+</p>
 
-<br />
-
-<div align="center">
-  <img src="https://img.shields.io/badge/Rust-151515?style=for-the-badge&logo=rust&logoColor=white" alt="Rust"/>
-  <img src="https://img.shields.io/badge/WebAssembly-151515?style=for-the-badge&logo=webassembly&logoColor=654FF0" alt="WebAssembly"/>
-  <img src="https://img.shields.io/badge/Python-151515?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python"/>
-  <img src="https://img.shields.io/badge/FastAPI-151515?style=for-the-badge&logo=fastapi&logoColor=009688" alt="FastAPI"/>
-  <img src="https://img.shields.io/badge/Cloudflare-151515?style=for-the-badge&logo=cloudflare&logoColor=F38020" alt="Cloudflare"/>
-  <img src="https://img.shields.io/badge/React_Native-151515?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native"/>
-  <img src="https://img.shields.io/badge/Kotlin-151515?style=for-the-badge&logo=kotlin&logoColor=7F52FF" alt="Kotlin"/>
-  <img src="https://img.shields.io/badge/React-151515?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
-  <img src="https://img.shields.io/badge/Next.js-151515?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js"/>
-  <img src="https://img.shields.io/badge/Angular-151515?style=for-the-badge&logo=angular&logoColor=DD0031" alt="Angular"/>
-  <img src="https://img.shields.io/badge/Node.js-151515?style=for-the-badge&logo=node.js&logoColor=339933" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/Express.js-151515?style=for-the-badge&logo=express&logoColor=white" alt="Express"/>
-  <img src="https://img.shields.io/badge/Hyperledger-151515?style=for-the-badge&logo=hyperledger&logoColor=white" alt="Hyperledger"/>
-  <img src="https://img.shields.io/badge/SQLite-151515?style=for-the-badge&logo=sqlite&logoColor=003B57" alt="SQLite"/>
-  <img src="https://img.shields.io/badge/MongoDB-151515?style=for-the-badge&logo=mongodb&logoColor=47A248" alt="MongoDB"/>
-  <img src="https://img.shields.io/badge/Docker-151515?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker"/>
-</div>
-
-## Engineering Metrics
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=MinzNhat&theme=transparent&hide_border=true&date_format=j%20M%5B%20Y%5D&mode=weekly" alt="GitHub Streak" />
-</div>
-
-## Connect
-
-<div align="center">
-  <a href="mailto:nhat.dang2004.cv@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+<p>
+  <a href="https://zonetrading.zone-trading.workers.dev">
+    <img src="https://img.shields.io/badge/ZoneTrading_Live-111827?style=flat-square&logo=cloudflare&logoColor=F38020" alt="ZoneTrading Live" />
   </a>
   <a href="https://linkedin.com/in/nhat2004cv/">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-111827?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
   </a>
-  <a href="https://github.com/MinzNhat">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <a href="mailto:nhat.dang2004.cv@gmail.com">
+    <img src="https://img.shields.io/badge/Email-111827?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" />
   </a>
+</p>
+
+</div>
+
+---
+
+Software Engineer & Computer Science student at **HCMUT**, focused on high-performance native/GPU applications, cross-platform Rust & WebAssembly interfaces, and fail-closed backend systems.
+
+### Featured Work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MinzNhat/ZoneTrading">
+        <img src="https://raw.githubusercontent.com/MinzNhat/ZoneTrading/main/docs/images/zoni-multi-agent.webp" alt="ZoneTrading Chart & Zoni AI" width="100%" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/MinzNhat/ZoneTrading">
+        <img src="https://raw.githubusercontent.com/MinzNhat/ZoneTrading/main/docs/images/market-map-voronoi.webp" alt="ZoneTrading Voronoi Market Map" width="100%" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+**[ZoneTrading](https://github.com/MinzNhat/ZoneTrading)** · [Live Web](https://zonetrading.zone-trading.workers.dev) · [Release v1.0.0](https://github.com/MinzNhat/ZoneTrading/releases/tag/v1.0.0)
+Open-source, GPU-accelerated multi-market charting & trading terminal for Windows, Android, and WebAssembly.
+- **Stack:** `Rust` `Makepad` `WebAssembly` `Python` `FastAPI` `SQLite` `MQL5` `Cloudflare Workers`
+- **Highlights:** Clean-room Pine Script v4-v6 engine, Footprint & Liquidity Heatmap orderflow, Voronoi/Treemap Market Map, multi-source News terminal, Zoni AI + MCP, and fail-closed idempotent MT5 execution.
+
+**[SecureQR Microservice](https://github.com/MinzNhat/Protected_QR)**
+Stateless microservice for copy-sensitive QR generation using a deterministic 34-byte binary protocol while preserving QR Error Correction Level H.
+- **Stack:** `Python` `OpenCV` `Node.js` `Docker`
+
+### Tech Stack
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust,wasm,py,fastapi,ts,react,nextjs,angular,kotlin,nodejs,sqlite,mongodb,cloudflare,docker,githubactions&perline=8&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=rust,wasm,py,fastapi,ts,react,nextjs,angular,kotlin,nodejs,sqlite,mongodb,cloudflare,docker,githubactions&perline=8&theme=light" />
+    <img src="https://skillicons.dev/icons?i=rust,wasm,py,fastapi,ts,react,nextjs,angular,kotlin,nodejs,sqlite,mongodb,cloudflare,docker,githubactions&perline=8&theme=dark" alt="Tech Stack" />
+  </picture>
 </div>
 
 <br />
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=100&section=footer" width="100%" />
-</p>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=MinzNhat&theme=transparent&hide_border=true&ring=38BDF8&fire=F97316&currStreakLabel=E5E7EB&sideLabels=9CA3AF&dates=6B7280&currStreakNum=F9FAFB&sideNums=F9FAFB&date_format=j%20M%5B%20Y%5D&mode=weekly" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=MinzNhat&theme=transparent&hide_border=true&ring=0284C7&fire=EA580C&currStreakLabel=111827&sideLabels=4B5563&dates=6B7280&currStreakNum=111827&sideNums=111827&date_format=j%20M%5B%20Y%5D&mode=weekly" />
+    <img src="https://streak-stats.demolab.com?user=MinzNhat&theme=transparent&hide_border=true&date_format=j%20M%5B%20Y%5D&mode=weekly" alt="GitHub Streak" />
+  </picture>
+</div>
