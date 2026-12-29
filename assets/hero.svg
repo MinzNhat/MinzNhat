@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="206" viewBox="0 0 900 206" fill="none">
+  <defs>
+    <linearGradient id="heroBg" x1="0" y1="0" x2="900" y2="206" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090e1a"/>
+      <stop offset="52%" stop-color="#0d1526"/>
+      <stop offset="100%" stop-color="#111936"/>
+    </linearGradient>
+    <radialGradient id="glowLeft" cx="0.22" cy="0.5" r="0.38">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.26"/>
+      <stop offset="55%" stop-color="#6366f1" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#090e1a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRight" cx="0.85" cy="0.25" r="0.42">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#10b981" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#090e1a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <linearGradient id="sigGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#93c5fd"/>
+    </linearGradient>
+    <clipPath id="heroClip">
+      <rect x="0.5" y="0.5" width="899" height="205" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#heroClip)">
+    <rect x="0.5" y="0.5" width="899" height="205" rx="16" fill="url(#heroBg)"/>
+    <rect x="0" y="0" width="900" height="206" fill="url(#glowLeft)"/>
+    <rect x="0" y="0" width="900" height="206" fill="url(#glowRight)"/>
+
+    <!-- Subtle horizon mountain/wave silhouette -->
+    <path d="M 0 185 Q 160 135 320 168 T 650 150 T 900 172 L 900 206 L 0 206 Z" fill="#070b14" fill-opacity="0.55"/>
+
+    <!-- Top-right dot pattern -->
+    <circle cx="780" cy="26" r="1.4" fill="#38bdf8" fill-opacity="0.10"/><circle cx="794" cy="26" r="1.4" fill="#38bdf8" fill-opacity="0.13"/><circle cx="808" cy="26" r="1.4" fill="#38bdf8" fill-opacity="0.16"/><circle cx="822" cy="26" r="1.4" fill="#38bdf8" fill-opacity="0.19"/><circle cx="836" cy="26" r="1.4" fill="#38bdf8" fill-opacity="0.22"/><circle cx="850" cy="26" r="1.4" fill="#38bdf8" fill-opacity="0.25"/><circle cx="864" cy="26" r="1.4" fill="#38bdf8" fill-opacity="0.28"/><circle cx="780" cy="40" r="1.4" fill="#38bdf8" fill-opacity="0.10"/><circle cx="794" cy="40" r="1.4" fill="#38bdf8" fill-opacity="0.13"/><circle cx="808" cy="40" r="1.4" fill="#38bdf8" fill-opacity="0.16"/><circle cx="822" cy="40" r="1.4" fill="#38bdf8" fill-opacity="0.19"/><circle cx="836" cy="40" r="1.4" fill="#38bdf8" fill-opacity="0.22"/><circle cx="850" cy="40" r="1.4" fill="#38bdf8" fill-opacity="0.25"/><circle cx="864" cy="40" r="1.4" fill="#38bdf8" fill-opacity="0.28"/><circle cx="780" cy="54" r="1.4" fill="#38bdf8" fill-opacity="0.10"/><circle cx="794" cy="54" r="1.4" fill="#38bdf8" fill-opacity="0.13"/><circle cx="808" cy="54" r="1.4" fill="#38bdf8" fill-opacity="0.16"/><circle cx="822" cy="54" r="1.4" fill="#38bdf8" fill-opacity="0.19"/><circle cx="836" cy="54" r="1.4" fill="#38bdf8" fill-opacity="0.22"/><circle cx="850" cy="54" r="1.4" fill="#38bdf8" fill-opacity="0.25"/><circle cx="864" cy="54" r="1.4" fill="#38bdf8" fill-opacity="0.28"/><circle cx="780" cy="68" r="1.4" fill="#38bdf8" fill-opacity="0.10"/><circle cx="794" cy="68" r="1.4" fill="#38bdf8" fill-opacity="0.13"/><circle cx="808" cy="68" r="1.4" fill="#38bdf8" fill-opacity="0.16"/><circle cx="822" cy="68" r="1.4" fill="#38bdf8" fill-opacity="0.19"/><circle cx="836" cy="68" r="1.4" fill="#38bdf8" fill-opacity="0.22"/><circle cx="850" cy="68" r="1.4" fill="#38bdf8" fill-opacity="0.25"/><circle cx="864" cy="68" r="1.4" fill="#38bdf8" fill-opacity="0.28"/>
+
+    <!-- Left emblem: Signature circle -->
+    <g transform="translate(138, 103)">
+      <circle r="66" fill="#0b1222" fill-opacity="0.88" stroke="url(#ringGrad)" stroke-width="2"/>
+      <circle r="58" fill="none" stroke="#1e293b" stroke-width="1" stroke-dasharray="4 4"/>
+      <!-- Stylized calligraphic MN signature -->
+      <path d="M -38 14 C -34 -18 -24 -26 -20 -6 C -16 14 -10 -18 -2 -18 C 4 -18 4 12 10 12 C 16 12 22 -18 32 -14 C 38 -11 32 14 40 10"
+            stroke="url(#sigGrad)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <path d="M -28 26 Q 4 18 36 24" stroke="#38bdf8" stroke-width="1.6" stroke-linecap="round" stroke-opacity="0.7" fill="none"/>
+      <text x="0" y="42" text-anchor="middle" fill="#64748b" font-family="Consolas, monospace" font-size="9.5" letter-spacing="2">@MINZNHAT</text>
+    </g>
+
+    <!-- Right content -->
+    <circle cx="283" cy="40" r="4" fill="#10b981"/>
+    <text x="295" y="44" fill="#94a3b8" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="12" font-weight="500">Hey, I'm Đặng Minh Nhật · Ho Chi Minh City, Vietnam</text>
+
+    <text x="278" y="84" fill="#f8fafc" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="27" font-weight="700" letter-spacing="-0.4">A developer who builds in public.</text>
+
+    <text x="278" y="112" fill="#94a3b8" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="13">Computer Science @ HCMUT — crafting GPU-accelerated Rust &amp; WebAssembly</text>
+    <text x="278" y="131" fill="#94a3b8" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="13">interfaces, fail-closed trading engines, and production full-stack systems.</text>
+
+    <g transform="translate(278, 152)"><rect width="130" height="24" rx="12" fill="#0f172a" fill-opacity="0.88" stroke="#1e293b" stroke-width="1"/><circle cx="12" cy="12" r="3.5" fill="#10b981"/><text x="22" y="15.5" fill="#cbd5e1" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="10.5" font-weight="500">Systems &amp; GPU UI</text></g><g transform="translate(416, 152)"><rect width="98" height="24" rx="12" fill="#0f172a" fill-opacity="0.88" stroke="#1e293b" stroke-width="1"/><circle cx="12" cy="12" r="3.5" fill="#a855f7"/><text x="22" y="15.5" fill="#cbd5e1" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="10.5" font-weight="500">Open Source</text></g><g transform="translate(523, 152)"><rect width="98" height="24" rx="12" fill="#0f172a" fill-opacity="0.88" stroke="#1e293b" stroke-width="1"/><circle cx="12" cy="12" r="3.5" fill="#38bdf8"/><text x="22" y="15.5" fill="#cbd5e1" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="10.5" font-weight="500">Rust &amp; WASM</text></g><g transform="translate(629, 152)"><rect width="92" height="24" rx="12" fill="#0f172a" fill-opacity="0.88" stroke="#1e293b" stroke-width="1"/><circle cx="12" cy="12" r="3.5" fill="#f59e0b"/><text x="22" y="15.5" fill="#cbd5e1" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="10.5" font-weight="500">Full-Stack</text></g><g transform="translate(729, 152)"><rect width="79" height="24" rx="12" fill="#0f172a" fill-opacity="0.88" stroke="#1e293b" stroke-width="1"/><circle cx="12" cy="12" r="3.5" fill="#22d3ee"/><text x="22" y="15.5" fill="#cbd5e1" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="10.5" font-weight="500">Shipping</text></g>
+  </g>
+  <rect x="0.5" y="0.5" width="899" height="205" rx="16" fill="none" stroke="#1e293b" stroke-width="1"/>
+</svg>
